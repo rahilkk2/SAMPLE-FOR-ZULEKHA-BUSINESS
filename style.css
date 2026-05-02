@@ -428,6 +428,61 @@ a {
     letter-spacing: 2px;
 }
 
+/* Titan Series Specific Styles */
+.titan-series {
+    background: linear-gradient(to top, transparent, rgba(150, 150, 160, 0.05), transparent);
+}
+
+.titan-card {
+    border-color: rgba(150, 150, 160, 0.2);
+}
+
+.titan-card:hover {
+    border-color: rgba(200, 200, 210, 0.4);
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.5), 0 0 20px rgba(200, 200, 210, 0.1);
+}
+
+.titan-card .card-link {
+    color: var(--text-secondary);
+}
+
+.titan-card .card-link:hover {
+    color: #fff;
+}
+
+.css-hexagon {
+    width: 34px;
+    height: 19.63px;
+    background: var(--text-secondary);
+    position: relative;
+    filter: drop-shadow(0 0 10px rgba(150, 150, 160, 0.3));
+}
+.css-hexagon::before,
+.css-hexagon::after {
+    content: "";
+    position: absolute;
+    width: 0;
+    border-left: 17px solid transparent;
+    border-right: 17px solid transparent;
+}
+.css-hexagon::before {
+    bottom: 100%;
+    border-bottom: 9.81px solid var(--text-secondary);
+}
+.css-hexagon::after {
+    top: 100%;
+    border-top: 9.81px solid var(--text-secondary);
+}
+
+.css-triangle {
+    width: 0;
+    height: 0;
+    border-left: 18px solid transparent;
+    border-right: 18px solid transparent;
+    border-bottom: 31px solid var(--text-secondary);
+    filter: drop-shadow(0 0 10px rgba(150, 150, 160, 0.3));
+}
+
 /* Craftsmanship Section */
 .craftsmanship {
     background: linear-gradient(to bottom, transparent, rgba(197, 160, 89, 0.05), transparent);
